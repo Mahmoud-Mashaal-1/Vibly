@@ -102,6 +102,22 @@ The project work is organized into two main Figma files:
   Contains the UX research and planning work.  
   [View UX Board](https://www.figma.com/board/G7irRF9j2q8ZdtcrwVPpJH/Vibly---UX?node-id=6-2854&t=AmJw1KmkmgZBi8bj-0)
 
-- **Vibly – UX Design File**  
-  Contains the complete User Experience design work.  
-  [View UX Design File](https://www.figma.com/design/eFkgJ1d1jTvIDssZB1As4F/vibly?node-id=0-1&t=tso8tRxrmoMwNtNg-1)
+  
+- ## Vibly – Complete UX/UI Design File
+
+Contains the complete UX/UI design process for Vibly, showcasing the full journey from initial research and wireframing to final UI designs and interactive prototyping.
+
+**What's Included:**
+- Cover & Project Overview
+- UX Research & Analysis
+- UX/UI Case Study
+- User Flows & Information Architecture
+- Low-Fidelity & High-Fidelity Wireframes
+- Complete UI Design
+- Design System
+- Components & Variants
+- Interactive Prototypes
+
+This file documents the entire design process, from the first wireframe to the final interactive prototype, including all the essential UX/UI deliverables.
+
+[View Full UX/UI Design File](https://www.figma.com/design/EfZEheonpMKjlLCZMVzhm9/Meen-Bawaz-El-Figma?node-id=2173-3298&t=x7Iv7GkPfCYADVRP-1)
